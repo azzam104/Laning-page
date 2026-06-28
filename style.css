@@ -1,0 +1,179 @@
+:root {
+    --dark-bg: #1f2937;
+    --main-text: #f9faf8;
+    --link-quote: #e5e7eb;
+    --button: #3882f6;
+}
+
+
+*, html, body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: roboto, sans-serif;
+}
+
+.counteiner {
+    background-color: var(--dark-bg);
+    padding: 10px 25px 25px
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: ;
+}
+
+.nav-text {
+    color: var(--main-text);
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.nav-link ul {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    font-size: 18px;
+    color: white;
+}
+
+
+.nav-link ul li a {
+    font-size: 18px;
+    color: var(--link-quote);
+    text-decoration: none;
+}
+
+.main {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin: 20px;
+    padding: 10px;
+}
+
+.hero {
+    
+}
+.hero h1 {
+    color: var(--main-text);
+    font-size: 48px;
+}
+
+.hero p {
+    color: var(--link-quote);
+    font-size: 18px;
+    width: 450px;
+}
+
+.image  a {
+    width: 400px;
+    height: 200px;
+    background-color: gray;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+}
+
+button {
+    background:var(--button);
+    color: white;
+    border:none;
+    padding: 5px 28px;
+    border-radius:4px;
+    align-items: center; 
+    border-radius: 5px;           
+}
+
+.info {
+    padding: 40px;
+    text-align: center;
+}
+
+.informasi {
+    display: flex;
+    justify-content: center;
+    color: var(--dark-bg);
+    padding: 10px 20px 40px;
+    font-size: 17px;
+    font-weight: 900px;
+}
+
+.info-random {
+    display: flex;
+    justify-content: space-around;
+}
+
+.square {
+    width: 150px;
+    height: 150px;
+    border: 4px solid #3882f6;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+
+.info-random p {
+    max-width: 150px;
+}
+
+.quote {
+    background-color: var(--link-quote);
+    padding: 50px; 
+}
+
+#quote-main {
+    font-size: 20px;
+    max-width: 490px;
+    margin: 5%;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+#by {
+    text-align: end;
+    font-weight: bold;
+}
+
+.iklan{
+    margin: 50px;
+    padding: 50px;
+}
+
+
+.main-iklan {
+    background-color: var(--button);
+    border-radius: ;
+    padding: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#firts {
+    color: white;
+    font-weight: bold;
+}
+
+#secon {color: white;}
+
+.button {
+    border: 2px solid white;
+    border-radius: 5px;
+}
+
+footer {
+    background-color: var(--dark-bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    color: white;
+    font-size: 30px;
+    font-weight: 300;
+    text-transform: capitalize;
+}
